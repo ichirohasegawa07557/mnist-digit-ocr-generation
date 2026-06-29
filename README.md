@@ -98,7 +98,7 @@ results/sequence_prediction.csv
 
 After running `python scripts/run_all.py`, these images appear in the README on GitHub.
 
-### 1. Real MNIST samples
+### 1. MNIST samples
 
 ![MNIST sample grid](results/mnist_sample_grid.png)
 
@@ -117,18 +117,6 @@ After running `python scripts/run_all.py`, these images appear in the README on 
 ### 5. Sequence OCR demo
 
 ![Sequence OCR demo](results/sequence_ocr_demo.png)
-
-## Suggested GitHub repository name
-
-```text
-mnist-digit-ocr-generation
-```
-
-## Suggested description
-
-```text
-Real MNIST handwritten digit OCR and generation using NumPy, IDX loading, sequence segmentation, and prototype-based synthesis.
-```
 
 ## Notes
 
