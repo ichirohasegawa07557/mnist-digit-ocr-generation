@@ -1,0 +1,12 @@
+[project]
+name = "mnist-digit-ocr-generation"
+version = "0.1.0"
+description = "Real MNIST handwritten digit OCR and generation using NumPy, IDX dataset loading, sequence segmentation, and prototype-based synthesis."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
